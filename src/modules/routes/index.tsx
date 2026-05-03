@@ -1,5 +1,7 @@
 import React from "react";
+import { NavigationContainer } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
+import Login from "../Login";
 
 export type RootStackParamList = {
   Login: undefined;
@@ -19,5 +21,16 @@ type PropsMain = {
 };
 
 export const MainNavigation = ({ screen, params }: PropsMain) => {
-  return null;
+  return (
+    <NavigationContainer>
+      <Stack.Navigator
+        initialRouteName={screen}
+        screenOptions={{
+          headerShown: false,
+        }}
+      >
+        <Stack.Screen name="Login" component={Login} initialParams={params} />
+      </Stack.Navigator>
+    </NavigationContainer>
+  );
 };
