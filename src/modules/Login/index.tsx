@@ -1,24 +1,20 @@
-import React, { useState } from "react";
-import { Alert } from "react-native";
-import { SceneHeader, SceneWrapper } from "../../components";
-import { Container } from "./style";
+import React from "react";
+import { Container, Wrapper } from "./style";
+import { theme } from "../../theme/colors";
 
 export default function Login() {
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
-
   return (
-    <SceneWrapper
-      renderHeader={
-        <SceneHeader
-          title="Login"
-          subtitle="Acesse sua conta"
-          showLogoImage
-          logoImageSource={require("../../assets/icon.png")}
-        />
-      }
+    <Wrapper
+      backgroundColor={theme.colors.background}
+      title="Login"
+      subtitle="Acesse sua conta"
+      showLogoImage
+      logoImageSource={require("../../assets/icon.png")}
+      hideFooter
+      headerSpacing={false}
+      transparentHeader
     >
       <Container />
-    </SceneWrapper>
+    </Wrapper>
   );
 }

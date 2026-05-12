@@ -1,5 +1,7 @@
 import styled from "styled-components/native";
 import { Dimensions } from "react-native";
+import { SceneWrapper } from "../../components";
+import { theme } from "../../theme/colors";
 
 const { width } = Dimensions.get("window");
 
@@ -9,6 +11,19 @@ type SpaceProp = {
 
 export const Space = styled.View<SpaceProp>`
   margin-top: ${(props: SpaceProp) => props.value ?? 0}px;
+`;
+
+export const Wrapper = styled(SceneWrapper).attrs({
+  headerStyles: {
+    title: {
+      color: theme.colors.text,
+    },
+    subtitle: {
+      color: theme.colors.text,
+    },
+  },
+})`
+  flex: 1;
 `;
 
 export const Container = styled.View``;
