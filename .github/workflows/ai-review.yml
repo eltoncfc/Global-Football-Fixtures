@@ -15,17 +15,11 @@ jobs:
       - name: Checkout Repo
         uses: actions/checkout@v4 # Robô oficial do GitHub para ler seus arquivos
 
-      - name: Google Gemini Code Review
-        # ESTA É A PARTE DO USES QUE VOCÊ PRECISAVA:
-        uses: google-github-actions/setup-gcloud@v2
-
-      - name: Gemini Review Script
+      - name: Gemini Code Review
+        uses: anc95/ChatGPT-CodeReview@main
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          # Aqui o comando para rodar a análise. 
-          # Se você quiser uma solução "pronta para usar" sem programar o script, 
-          # recomendo trocar o bloco acima por esta Action da comunidade:
-
-          # uses: anc95/ChatGPT-CodeReview@main (ela aceita Gemini também)
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TYPE: gemini
+          MODEL: gemini-1.5-flash
+          LANGUAGE: Portuguese

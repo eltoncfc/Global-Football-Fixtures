@@ -27,10 +27,10 @@ export const palette = {
 export const theme = {
   colors: {
     // MAPEAMENTO SEMÂNTICO
-    background: palette.gray50,
+    background: palette.primaryDark,
     surface: palette.white,
-    text: palette.gray800,
-    textSecondary: palette.gray600,
+    text: palette.gray50,
+    textSecondary: palette.gray100,
     border: palette.gray200,
 
     // ELEMENTOS DE FUTEBOL
