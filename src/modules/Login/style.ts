@@ -31,7 +31,7 @@ export const Container = styled.View``;
 export const Header = styled.View`
   width: 100%;
   align-items: center;
-  background-color: white;
+  background-color: ${theme.colors.surface};
 `;
 
 export const HeaderImage = styled.Image`
@@ -52,11 +52,11 @@ export const Title = styled.Text`
   margin-top: 16px;
   margin-bottom: 24px;
   text-align: center;
-  color: #333;
+  color: ${theme.colors.black};
 `;
 
 export const FormWrapper = styled.View`
   flex: 1;
   width: 100%;
-  background-color: white;
+  background-color: ${theme.colors.surface};
 `;

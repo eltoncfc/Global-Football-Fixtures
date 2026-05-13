@@ -5,5 +5,5 @@
     "typeRoots": ["./node_modules/@types", "./types"],
     "jsx": "react-native"
   },
-  "include": ["src", "types"]
+  "include": ["App.tsx", "index.ts", "supabase.ts", "src", "types"]
 }

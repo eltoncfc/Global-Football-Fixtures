@@ -1,6 +1,7 @@
 import React from "react";
 import { Container, Wrapper } from "./style";
 import { theme } from "../../theme/colors";
+import { storageImages } from "../../services/storageImages";
 
 export default function Login() {
   return (
@@ -9,7 +10,7 @@ export default function Login() {
       title="Login"
       subtitle="Acesse sua conta"
       showLogoImage
-      logoImageSource={require("../../assets/icon.png")}
+      logoImageSource={storageImages.mainLogo}
       hideFooter
       headerSpacing={false}
       transparentHeader
