@@ -3,6 +3,7 @@ import { Container, Wrapper } from "./style";
 import { theme } from "../../theme/colors";
 import { storageImages } from "../../services/storageImages";
 import CustomInput from "../../components/CustomInput";
+import CustomButton from "../../components/CustomButton";
 
 export default function Login() {
   return (
@@ -32,6 +33,7 @@ export default function Login() {
         textContentType="password"
         secureTextEntry
       />
+      <CustomButton title="Continuar" variant="secondary" onPress={() => {}} />
 
       <Container />
     </Wrapper>
