@@ -2,6 +2,7 @@ import React from "react";
 import { Container, Wrapper } from "./style";
 import { theme } from "../../theme/colors";
 import { storageImages } from "../../services/storageImages";
+import CustomInput from "../../components/CustomInput";
 
 export default function Login() {
   return (
@@ -15,6 +16,23 @@ export default function Login() {
       headerSpacing={false}
       transparentHeader
     >
+      <CustomInput
+        label="E-mail"
+        placeholder="Digite seu e-mail"
+        keyboardType="email-address"
+        autoCapitalize="none"
+      />
+
+      <CustomInput
+        label="Senha"
+        placeholder="Digite sua senha"
+        autoCapitalize="none"
+        autoCorrect={false}
+        autoComplete="current-password"
+        textContentType="password"
+        secureTextEntry
+      />
+
       <Container />
     </Wrapper>
   );
