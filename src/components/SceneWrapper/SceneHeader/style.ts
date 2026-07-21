@@ -56,8 +56,8 @@ export const TitleWrapper = styled.View<HeaderContentProps>`
 `;
 
 export const LogoImage = styled.Image`
-  width: 36px;
-  height: 36px;
+  width: 120px;
+  height: 120px;
   margin-bottom: 6px;
 `;
 
