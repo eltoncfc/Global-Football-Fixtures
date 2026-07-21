@@ -32,8 +32,8 @@ export const InputContainer = styled.View<InputContainerProps>`
     $hasError
       ? theme.colors.error
       : $isFocused
-      ? theme.colors.pitch
-      : theme.colors.border};
+        ? theme.colors.pitch
+        : theme.colors.border};
   opacity: ${({ $isDisabled }: InputContainerProps) => ($isDisabled ? 0.6 : 1)};
 `;
 

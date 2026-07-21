@@ -1,9 +1,10 @@
 import React from "react";
-import { Container, Wrapper } from "./style";
+import { Wrapper } from "./style";
 import { theme } from "../../theme/colors";
 import { storageImages } from "../../services/storageImages";
 import CustomInput from "../../components/CustomInput";
 import CustomButton from "../../components/CustomButton";
+import { Space } from "../../components/Structure";
 
 export default function Login() {
   return (
@@ -13,7 +14,18 @@ export default function Login() {
       subtitle="Acesse sua conta"
       showLogoImage
       logoImageSource={storageImages.mainLogo}
-      hideFooter
+      hideFooter={false}
+      footer={
+        <CustomButton
+          title="Continuar"
+          variant="secondary"
+          onPress={() => {}}
+        />
+      }
+      footerStyle={{
+        backgroundColor: theme.colors.background,
+        borderTopWidth: 0,
+      }}
       headerSpacing={false}
       transparentHeader
     >
@@ -23,7 +35,7 @@ export default function Login() {
         keyboardType="email-address"
         autoCapitalize="none"
       />
-
+      <Space value={16} />
       <CustomInput
         label="Senha"
         placeholder="Digite sua senha"
@@ -33,9 +45,6 @@ export default function Login() {
         textContentType="password"
         secureTextEntry
       />
-      <CustomButton title="Continuar" variant="secondary" onPress={() => {}} />
-
-      <Container />
     </Wrapper>
   );
 }

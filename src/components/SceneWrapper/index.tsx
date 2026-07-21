@@ -20,6 +20,7 @@ type SceneWrapperProps = {
   contentContainerStyle?: StyleProp<ViewStyle>;
   edges?: Edge[];
   footer?: ReactNode | (() => ReactNode);
+  footerStyle?: StyleProp<ViewStyle>;
   fullWidth?: boolean;
   headerProps?: SceneHeaderProps;
   headerStyles?: {
@@ -59,6 +60,7 @@ export default function SceneWrapper({
   contentContainerStyle,
   edges = ["top", "right", "bottom", "left"],
   footer,
+  footerStyle,
   fullWidth = false,
   headerProps,
   headerStyles,
@@ -148,7 +150,9 @@ export default function SceneWrapper({
         )}
       </Content>
 
-      {!hideFooter && footerContent ? <Footer>{footerContent}</Footer> : null}
+      {!hideFooter && footerContent ? (
+        <Footer style={footerStyle}>{footerContent}</Footer>
+      ) : null}
     </Container>
   );
 }
