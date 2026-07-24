@@ -2,6 +2,7 @@ import React from "react";
 import { NavigationContainer } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import Login from "../Login";
+import Home from "../Home";
 
 export type RootStackParamList = {
   Login: undefined;
@@ -30,6 +31,7 @@ export const MainNavigation = ({ screen, params }: PropsMain) => {
         }}
       >
         <Stack.Screen name="Login" component={Login} initialParams={params} />
+        <Stack.Screen name="Home" component={Home} initialParams={params} />
       </Stack.Navigator>
     </NavigationContainer>
   );

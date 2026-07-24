@@ -5,8 +5,15 @@ import { storageImages } from "../../services/storageImages";
 import CustomInput from "../../components/CustomInput";
 import CustomButton from "../../components/CustomButton";
 import { Space } from "../../components/Structure";
+import { useNavigation } from "@react-navigation/native";
+import type { NativeStackNavigationProp } from "@react-navigation/native-stack";
+import type { RootStackParamList } from "../routes";
+
+type LoginNavigationProp = NativeStackNavigationProp<RootStackParamList>;
 
 export default function Login() {
+  const navigation = useNavigation<LoginNavigationProp>();
+
   return (
     <Wrapper
       backgroundColor={theme.colors.background}
@@ -19,7 +26,7 @@ export default function Login() {
         <CustomButton
           title="Continuar"
           variant="secondary"
-          onPress={() => {}}
+          onPress={() => navigation.navigate("Home")}
         />
       }
       footerStyle={{
